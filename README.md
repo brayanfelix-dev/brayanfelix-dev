@@ -2,6 +2,10 @@
   <img src="./banner.png" width="100%" alt="Brayan Félix - Freight Linux">
 </div>
 
+<div align="center">
+  <img src="./intro.webp" width="100%" alt="Apresentação Brayan Félix">
+</div>
+
 # Hi there! 👋 I'm Brayan Félix
 
 ### Aspiring Software Developer | Web Development & Game Development
