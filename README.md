@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="./banner.png" width="100%" alt="Brayan Félix - Freight Linux">
+</div>
+
 # Hi there! 👋 I'm Brayan Félix
 
 ### Aspiring Software Developer | Web Development & Game Development
