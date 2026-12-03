@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi there! 👋 I'm Brayan Félix
 
-<!--
-**brayanfelix-dev/brayanfelix-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Developer | Web Development & Game Development
 
-Here are some ideas to get you started:
+I'm a technology student from Tabatinga, Amazonas, Brazil, passionate about programming, software development and creating new projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+- 🎓 Technology student at IFAM.
+- 💻 Interested in Web Development and Game Development.
+- 🌱 Currently learning programming and improving my development skills.
+- 🎮 Exploring game development with Unity.
+- 🤖 Building personal projects and experimenting with new technologies.
+
+## 🛠️ Technologies I'm Learning
+
+- HTML & CSS
+- JavaScript
+- Python
+- C#
+- Unity
+- Git & GitHub
+
+## 📂 My Projects
+
+- 🌱 **Raízes do Alto** — A project focused on connecting local producers and consumers.
+- 🎄 **IFAM Christmas Experience 2026** — An interactive Christmas web experience.
+- 🎮 **Projeto Terror Amazônico** — A horror game inspired by Amazonian folklore.
+- 🤖 **M.I.R.A.** — A personal AI assistant project.
+
+## 🎯 Goals
+
+- Improve my software development skills.
+- Build useful and creative projects.
+- Explore Web Development and Game Development.
+- Pursue a degree in Computer Science.
+
+## 📫 Connect With Me
+
+- GitHub: [@brayanfelix-dev](https://github.com/brayanfelix-dev)
+
+---
+
+*Always learning, building and improving.* 🚀
