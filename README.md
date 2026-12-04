@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="./intro.webp" width="100%" alt="Apresentação Brayan Félix">
+  <img src="./profile-sections.webp" width="100%" alt="Olá, sou Brayan Félix — Sobre mim e tecnologias">
 </div>
 
 # Hi there! 👋 I'm Brayan Félix
